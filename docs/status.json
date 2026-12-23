@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-22T14:01:16Z",
+ "generated_utc": "2026-12-23T13:49:27Z",
  "schema": 1,
  "sources": {
   "celestrak": {
-   "fetched_utc": "2026-12-22T14:01:16Z",
+   "fetched_utc": "2026-12-23T13:49:27Z",
    "result": "ok"
   },
   "nasa_donki": {
@@ -14,7 +14,8 @@
    "result": "ok"
   },
   "usno": {
-   "result": "ok"
+   "result": "failed",
+   "why": "URLError"
   }
  }
 }
