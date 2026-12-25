@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-24T13:53:41Z",
+ "generated_utc": "2026-12-25T13:47:41Z",
  "schema": 1,
  "sources": {
   "celestrak": {
-   "fetched_utc": "2026-12-24T13:53:41Z",
-   "result": "ok"
+   "result": "skipped",
+   "why": "No answer from CelesTrak. Not retrying."
   },
   "nasa_donki": {
    "result": "skipped",
